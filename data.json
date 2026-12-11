@@ -75,6 +75,24 @@
     "Sansiro": 6,
     "Onkel E": 6
    }
+  },
+  {
+   "id": "g1796981314421",
+   "nightId": "n1796967396174",
+   "ts": 1796981314421,
+   "kind": "makker",
+   "melder": "Onkel E",
+   "makker": "Sansiro",
+   "level": 13,
+   "type": 0,
+   "diff": -3,
+   "sol": null,
+   "solo": null,
+   "won": false,
+   "charges": {
+    "Onkel E": 14,
+    "Sansiro": 14
+   }
   }
  ],
  "nights": [
