@@ -39,6 +39,24 @@
    "charges": {
     "Wuffi": 18
    }
+  },
+  {
+   "id": "g1796967485474",
+   "nightId": "n1796967396174",
+   "ts": 1796967485474,
+   "kind": "makker",
+   "melder": "Onkel E",
+   "makker": "Sansiro",
+   "level": 9,
+   "type": 3,
+   "diff": -1,
+   "sol": null,
+   "solo": null,
+   "won": false,
+   "charges": {
+    "Onkel E": 12,
+    "Sansiro": 12
+   }
   }
  ],
  "nights": [
