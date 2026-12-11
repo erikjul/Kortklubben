@@ -17,6 +17,28 @@
     "Wuffi": 8,
     "Dalager": 8
    }
+  },
+  {
+   "id": "g1796967446342",
+   "nightId": "n1796967396174",
+   "ts": 1796967446342,
+   "kind": "sol",
+   "melder": null,
+   "makker": null,
+   "level": null,
+   "type": null,
+   "diff": null,
+   "sol": 0,
+   "solo": [
+    {
+     "p": "Wuffi",
+     "won": false
+    }
+   ],
+   "won": false,
+   "charges": {
+    "Wuffi": 18
+   }
   }
  ],
  "nights": [
