@@ -1,1 +1,31 @@
-{"games":[],"nights":[],"cfg":null}
+{
+ "games": [
+  {
+   "id": "g1796967396175",
+   "nightId": "n1796967396174",
+   "ts": 1796967396174,
+   "kind": "makker",
+   "melder": "Sansiro",
+   "makker": "Onkel E",
+   "level": 10,
+   "type": 1,
+   "diff": 0,
+   "sol": null,
+   "solo": null,
+   "won": true,
+   "charges": {
+    "Wuffi": 8,
+    "Dalager": 8
+   }
+  }
+ ],
+ "nights": [
+  {
+   "id": "n1796967396174",
+   "date": "2026-12-11",
+   "startedAt": 1796967396174,
+   "endedAt": null
+  }
+ ],
+ "cfg": null
+}
