@@ -57,6 +57,24 @@
     "Onkel E": 12,
     "Sansiro": 12
    }
+  },
+  {
+   "id": "g1796981283304",
+   "nightId": "n1796967396174",
+   "ts": 1796981283304,
+   "kind": "makker",
+   "melder": "Wuffi",
+   "makker": "Dalager",
+   "level": 9,
+   "type": 0,
+   "diff": 2,
+   "sol": null,
+   "solo": null,
+   "won": true,
+   "charges": {
+    "Sansiro": 6,
+    "Onkel E": 6
+   }
   }
  ],
  "nights": [
